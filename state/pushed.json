@@ -244,6 +244,7 @@
 "ZEC-USD-1h-accumulation-2026-11-25T14-00-00Z-model2-demand|potential",
 "ZEC-USD-1h-accumulation-2026-11-25T14-00-00Z-model2-liquidity|confirmed",
 "ZEC-USD-1h-accumulation-2026-11-25T14-00-00Z-model2-liquidity|potential",
+"ZEC-USD-4h-accumulation-2026-11-21T00-00-00Z-model2-demand|confirmed",
 "ZEC-USD-4h-accumulation-2026-11-21T00-00-00Z-model2-demand|potential",
 "zone|AAPL|demand|1D|2026-11-06T05:00:00Z|hit",
 "zone|AAPL|demand|8h|2026-11-06T14:30:00Z|hit",
