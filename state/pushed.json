@@ -836,6 +836,7 @@
 "zone|HBAR-USD|demand|5D|2024-10-29T00:00:00Z|hit",
 "zone|HBAR-USD|demand|5D|2024-11-03T00:00:00Z|hit",
 "zone|HBAR-USD|demand|6D|2024-10-26T00:00:00Z|hit",
+"zone|HBAR-USD|demand|bojan|18h|2026-11-28T18:00:00Z",
 "zone|HBAR-USD|supply|12h|2026-11-19T00:00:00Z|hit",
 "zone|HBAR-USD|supply|12h|2026-11-23T12:00:00Z|hit",
 "zone|HBAR-USD|supply|1D|2026-11-17T00:00:00Z|hit",
