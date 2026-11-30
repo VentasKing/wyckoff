@@ -788,6 +788,7 @@
 "zone|ETH-USD|demand|bojan|6h|2026-11-28T18:00:00Z",
 "zone|ETH-USD|supply|18h|2026-11-23T00:00:00Z|hit",
 "zone|ETH-USD|supply|18h|2026-11-23T18:00:00Z|hit",
+"zone|ETH-USD|supply|18h|2026-11-26T18:00:00Z|hit",
 "zone|ETH-USD|supply|1D|2026-11-17T00:00:00Z|hit",
 "zone|ETH-USD|supply|1D|2026-11-19T00:00:00Z|hit",
 "zone|ETH-USD|supply|2D|2026-11-17T00:00:00Z|hit",
