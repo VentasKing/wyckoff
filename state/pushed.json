@@ -1270,6 +1270,7 @@
 "zone|NEAR-USD|demand|6h|2026-09-16T12:00:00Z|hit",
 "zone|NEAR-USD|demand|6h|2026-12-03T06:00:00Z|hit",
 "zone|NEAR-USD|demand|7h|2026-11-24T21:00:00Z|hit",
+"zone|NEAR-USD|demand|bojan|18h|2026-12-04T18:00:00Z",
 "zone|NEAR-USD|supply|18h|2026-11-23T00:00:00Z|hit",
 "zone|NEAR-USD|supply|18h|2026-11-27T18:00:00Z|hit",
 "zone|NEAR-USD|supply|1D|2026-11-17T00:00:00Z|hit",
