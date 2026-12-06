@@ -1441,6 +1441,7 @@
 "zone|PEPE-USD|demand|7h|2026-11-29T00:00:00Z|hit",
 "zone|PEPE-USD|demand|8h|2026-08-18T16:00:00Z|hit",
 "zone|PEPE-USD|demand|bojan|4h|2026-11-14T16:00:00Z",
+"zone|PEPE-USD|supply|12h|2026-12-04T00:00:00Z|hit",
 "zone|PEPE-USD|supply|18h|2026-11-27T18:00:00Z|hit",
 "zone|PEPE-USD|supply|1D|2026-11-16T00:00:00Z|hit",
 "zone|PEPE-USD|supply|1D|2026-11-19T00:00:00Z|hit",
