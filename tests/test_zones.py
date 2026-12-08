@@ -146,7 +146,19 @@ def test_stock_price_gap_makes_a_zone():
     # OB 100-104, then a gap up: next candle's low 110 > 104, high 120 -> imbalance 16 = 4x
     rows = UP + [(103, 104, 100, 101), (111, 120, 110, 118), (118, 119, 112, 113), (113, 115, 111, 114)]
     df = frame(rows)
-    assert not [z for z in find_zones(df, "1D", min_ratio=2) if z.lo == 100]
-    z = [z for z in find_zones(df, "1D", min_ratio=2, gaps=True) if z.lo == 100]
+    assert not [z for z in find_zones(df, "1D", min_ratio=3) if z.lo == 100]          # as a fair value gap: 2.5x
+    z = [z for z in find_zones(df, "1D", min_ratio=3, gaps=True) if z.lo == 100]
     assert len(z) == 1 and z[0].via == "gap" and z[0].kind == "ob" and z[0].ratio == 4 and z[0].touch is None
     assert not [z for z in find_zones(df, "1D", min_ratio=5, gaps=True) if z.lo == 100]
+
+
+def test_sand_5h_big_gap_after_a_failed_small_one():
+    """SAND-USD 5h, Dec 4 2026: the 7am red candle left a small gap of its own (its zone
+    fails the imbalance rule), then the noon candle left a big one.  The 7am candle is
+    the supply OB (0.0305-0.0319, ~4x imbalance) and is still untouched."""
+    import json, pathlib
+    rows = json.loads((pathlib.Path(__file__).parent / "data" / "sand_5h_2026-12-07.json").read_text())
+    df = pd.DataFrame([r[1:] for r in rows], columns=["open", "high", "low", "close"],
+                      index=pd.to_datetime([r[0] for r in rows], unit="s", utc=True))
+    zs = [z for z in find_zones(df, "5h", "supply", 0.05, 2.3) if (z.lo, z.hi) == (0.0305, 0.0319)]
+    assert len(zs) == 1 and zs[0].kind == "ob" and zs[0].ratio > 3 and zs[0].touch is None

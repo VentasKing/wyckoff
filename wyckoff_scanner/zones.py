@@ -115,16 +115,19 @@ def find_zones(df: pd.DataFrame, tf: str, side: str = "demand", touch_tol: float
         d = j - 1                          # displacement candle
         if not c[d] > o[d]:
             continue
-        if j >= 3 and l[j - 1] > h[j - 3]:
-            continue                       # a second gap in the same move: the zone is before the first
-        cands.append((j, d - 1, l[j], h[d] - l[d], "fvg"))
+        cont = j >= 3 and l[j - 1] > h[j - 3]     # a second gap right after another one
+        cands.append((j, d - 1, l[j], h[d] - l[d], "fvg" + ("+" if cont else "")))
     if gaps:
         for q in range(1, n):
             if l[q] > h[q - 1]:
                 cands.append((q, q - 1, l[q], None, "gap"))
-    cands.sort(key=lambda x: (x[0], x[4] != "fvg"))
-    out, seen = [], []
+    cands.sort(key=lambda x: (x[0], x[4] == "gap"))
+    out, seen, made = [], [], set()
     for j, p, above, imb, via in cands:
+        if via == "fvg+":
+            if j - 1 in made:
+                continue                   # same move as the gap before, which already made a zone
+            via = "fvg"
         k = p
         while k - 1 >= 0 and l[k] < l[k - 1]:
             k -= 1
@@ -143,6 +146,7 @@ def find_zones(df: pd.DataFrame, tf: str, side: str = "demand", touch_tol: float
         if imb < min_ratio * (hi - lo):
             continue                       # the imbalance must be >= min_ratio x the zone (high to low)
         seen.append((first, last))
+        made.add(j)
         z = Zone(side, kind, tf, lo, hi, first, last, j)
         z.via = via
         z.ratio = float(imb / (hi - lo)) if hi > lo else float("inf")
