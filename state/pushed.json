@@ -93,6 +93,7 @@
 "BAT-USD-1h-accumulation-2026-12-04T23-00-00Z-model2-demand|confirmed",
 "BAT-USD-1h-accumulation-2026-12-04T23-00-00Z-model2-demand|potential",
 "BAT-USD-1h-distribution-2026-11-30T23-00-00Z-model2-liquidity|potential",
+"BAT-USD-30m-accumulation-2026-12-09T05-00-00Z-model2-demand|potential",
 "BAT-USD-30m-distribution-2026-12-06T12-30-00Z-model1|forming",
 "BAT-USD-30m-distribution-2026-12-06T12-30-00Z-model2-supply|potential",
 "BAT-USD-4h-accumulation-2026-11-21T04-00-00Z-model1|confirmed",
