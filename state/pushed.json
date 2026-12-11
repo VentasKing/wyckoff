@@ -1549,6 +1549,7 @@
 "zone|NFLX|demand|1W|2024-04-22T00:00:00Z|hit",
 "zone|NFLX|supply|1D|2026-11-18T05:00:00Z|hit",
 "zone|NFLX|supply|1W|2026-10-05T00:00:00Z|hit",
+"zone|NFLX|supply|1W|2026-11-09T00:00:00Z|hit",
 "zone|NFLX|supply|8h|2026-11-18T14:30:00Z|hit",
 "zone|NKE|demand|1D|2026-11-23T05:00:00Z|hit",
 "zone|NKE|demand|1W|2026-09-28T00:00:00Z|hit",
