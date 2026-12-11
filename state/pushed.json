@@ -1912,6 +1912,7 @@
 "zone|SOL-USD|demand|7h|2026-11-26T21:00:00Z|hit",
 "zone|SOL-USD|demand|7h|2026-11-29T00:00:00Z|hit",
 "zone|SOL-USD|demand|7h|2026-12-09T00:00:00Z|hit",
+"zone|SOL-USD|demand|bojan|6h|2026-12-11T06:00:00Z",
 "zone|SOL-USD|supply|12h|2026-11-23T12:00:00Z|hit",
 "zone|SOL-USD|supply|18h|2026-11-19T00:00:00Z|hit",
 "zone|SOL-USD|supply|18h|2026-11-23T18:00:00Z|hit",
