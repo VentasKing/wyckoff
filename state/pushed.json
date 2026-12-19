@@ -1343,6 +1343,7 @@
 "zone|ENA-USD|supply|7h|2026-12-04T14:00:00Z|hit",
 "zone|ENA-USD|supply|7h|2026-12-08T21:00:00Z|hit",
 "zone|ENA-USD|supply|8h|2026-12-04T08:00:00Z|hit",
+"zone|ENA-USD|supply|bojan|5h|2026-12-18T20:00:00Z",
 "zone|ETC-USD|demand|12h|2026-11-22T00:00:00Z|hit",
 "zone|ETC-USD|demand|12h|2026-11-25T00:00:00Z|hit",
 "zone|ETC-USD|demand|12h|2026-12-12T12:00:00Z|hit",
