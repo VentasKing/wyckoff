@@ -1910,6 +1910,7 @@
 "zone|NVDA|supply|1D|2026-11-13T05:00:00Z|hit",
 "zone|NVDA|supply|8h|2026-11-13T14:30:00Z|hit",
 "zone|ONDO-USD|demand|18h|2026-04-12T18:00:00Z|hit",
+"zone|ONDO-USD|demand|18h|2026-12-16T18:00:00Z|hit",
 "zone|ONDO-USD|demand|1W|2024-01-29T00:00:00Z|hit",
 "zone|ONDO-USD|demand|1W|2026-04-06T00:00:00Z|hit",
 "zone|ONDO-USD|demand|1W|2026-04-20T00:00:00Z|hit",
@@ -2657,5 +2658,6 @@
 "zone|ZEC-USD|supply|8h|2026-11-23T16:00:00Z|hit",
 "zone|ZEC-USD|supply|8h|2026-11-26T00:00:00Z|hit",
 "zone|ZEC-USD|supply|8h|2026-12-14T08:00:00Z|hit",
+"zone|ZEC-USD|supply|bojan|4h|2026-12-20T08:00:00Z",
 "zone|seeded"
 ]
