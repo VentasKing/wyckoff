@@ -1592,6 +1592,7 @@
 "zone|GS|supply|8h|2026-11-23T14:30:00Z|hit",
 "zone|HBAR-USD|demand|12h|2026-11-25T00:00:00Z|hit",
 "zone|HBAR-USD|demand|12h|2026-12-05T00:00:00Z|hit",
+"zone|HBAR-USD|demand|18h|2026-12-16T18:00:00Z|hit",
 "zone|HBAR-USD|demand|1D|2023-01-07T00:00:00Z|hit",
 "zone|HBAR-USD|demand|1W|2024-10-28T00:00:00Z|hit",
 "zone|HBAR-USD|demand|2W|2022-11-28T00:00:00Z|hit",
