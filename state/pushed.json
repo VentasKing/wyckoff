@@ -1308,6 +1308,7 @@
 "zone|DOGE-USD|supply|8h|2026-12-14T08:00:00Z|hit",
 "zone|DOT-USD|demand|12h|2026-11-25T00:00:00Z|hit",
 "zone|DOT-USD|demand|18h|2026-12-12T18:00:00Z|hit",
+"zone|DOT-USD|demand|18h|2026-12-16T18:00:00Z|hit",
 "zone|DOT-USD|demand|5h|2026-12-09T05:00:00Z|hit",
 "zone|DOT-USD|demand|6h|2026-11-25T06:00:00Z|hit",
 "zone|DOT-USD|demand|7h|2026-11-25T07:00:00Z|hit",
